@@ -1,5 +1,7 @@
 # Laravel In-Memory City API
 
+> **Update:** Minor change made on 2025-12-24 for repository sync test.
+
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![PHP](https://img.shields.io/badge/php-%5E8.2-777BB4.svg)
 ![Laravel](https://img.shields.io/badge/laravel-11.x-FF2D20.svg)
